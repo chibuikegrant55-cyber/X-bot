@@ -1,0 +1,21 @@
+{
+  "name": "x-bot",
+  "version": "4.0.0",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check index.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "@distube/ytdl-core": "latest",
+    "pino": "latest",
+    "qrcode-terminal": "latest",
+    "yt-search": "latest"
+  }
+}
